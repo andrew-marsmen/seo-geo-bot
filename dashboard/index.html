@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mars Men — SEO / AI Visibility</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#151922; --panel2:#1b2130; --line:#262e3d;
+    --txt:#e7ecf3; --mut:#94a0b4; --acc:#e2542c; --acc2:#f0a23b;
+    --good:#3fb27f; --warn:#e0a93b; --bad:#e0533d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header{padding:28px 32px 8px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px}
+  h1{margin:0;font-size:22px;letter-spacing:.2px}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--mut);font-size:13px}
+  .wrap{padding:16px 32px 64px;max-width:1280px}
+  .grid{display:grid;gap:16px}
+  .cards{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:8px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .card .k{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+  .card .v{font-size:30px;font-weight:650;margin-top:6px}
+  .card .d{font-size:12px;margin-top:4px;color:var(--mut)}
+  .pill{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:600}
+  .pill.good{background:rgba(63,178,127,.16);color:var(--good)}
+  .pill.warn{background:rgba(224,169,59,.16);color:var(--warn)}
+  .pill.bad{background:rgba(224,83,61,.16);color:var(--bad)}
+  section{margin-top:28px}
+  section h2{font-size:14px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);margin:0 0 12px;font-weight:650}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .two{grid-template-columns:1fr 1fr}
+  @media(max-width:840px){.two{grid-template-columns:1fr}}
+  canvas{max-height:280px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mut);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+  tr:hover td{background:var(--panel2)}
+  .sev-high{color:var(--bad);font-weight:600}
+  .sev-med{color:var(--warn)}
+  .sev-low{color:var(--mut)}
+  .empty{color:var(--mut);font-style:italic;padding:24px;text-align:center}
+  code{background:var(--panel2);padding:1px 6px;border-radius:5px;font-size:12px;color:var(--acc2)}
+  .foot{color:var(--mut);font-size:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+  a{color:var(--acc2)}
+  /* feature toolbar */
+  .toolbar{position:sticky;top:0;z-index:20;background:rgba(11,13,18,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);padding:10px 32px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .toolbar .tlabel{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut);margin-right:4px}
+  .btn{appearance:none;border:1px solid var(--line);background:var(--panel2);color:var(--txt);
+    font:600 12.5px/1 inherit;padding:8px 12px;border-radius:9px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:all .12s}
+  .btn:hover{border-color:var(--acc);background:#20283a}
+  .btn:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+  .btn .ic{font-size:13px;opacity:.85}
+  .btn.run{border-color:rgba(226,84,44,.5)}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:var(--panel2);border:1px solid var(--acc);color:var(--txt);padding:11px 16px;border-radius:10px;
+    font-size:13px;box-shadow:0 8px 30px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:all .2s;z-index:50}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .toast code{color:var(--acc2)}
+  @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1><span>Mars Men</span> · SEO &amp; AI Visibility</h1>
+    <div class="sub" id="subtitle">loading…</div>
+  </div>
+  <div class="sub" id="genat"></div>
+</header>
+
+<nav class="toolbar" id="toolbar" aria-label="Run a feature">
+  <span class="tlabel">Run</span>
+  <button class="btn run" data-cmd="python3 main.py all" data-go="">▶ Full monthly run</button>
+  <button class="btn" data-cmd="python3 main.py technical" data-go="issues">Technical audit</button>
+  <button class="btn" data-cmd="python3 main.py geo-audit" data-go="geoaudit">GEO audit</button>
+  <button class="btn" data-cmd="python3 main.py onpage" data-go="issues">On-page fixes</button>
+  <button class="btn" data-cmd="python3 main.py ai-visibility" data-go="gaps">AI visibility</button>
+  <button class="btn" data-cmd="python3 main.py keywords" data-go="plan">Keywords</button>
+  <button class="btn" data-cmd="python3 main.py briefs" data-go="plan">Content briefs</button>
+  <button class="btn" data-cmd="python3 main.py backlinks" data-go="anchors">Backlinks</button>
+  <button class="btn" data-cmd="python3 main.py citations" data-go="citations">AI citations</button>
+  <button class="btn" data-cmd="python3 main.py ranks" data-go="ranks">Rank tracking</button>
+  <button class="btn" data-cmd="python3 main.py report" data-go="">Report</button>
+  <button class="btn" data-cmd="/blog-copy" data-go="">Blog copy</button>
+</nav>
+
+<div class="wrap">
+  <div class="grid cards" id="scorecards"></div>
+
+  <section>
+    <h2>Trends</h2>
+    <div class="grid two">
+      <div class="panel"><canvas id="healthChart"></canvas></div>
+      <div class="panel"><canvas id="aivChart"></canvas></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Organic KPIs (GA4 / Search Console)</h2>
+    <div class="panel"><canvas id="kpiChart"></canvas></div>
+  </section>
+
+  <section>
+    <h2>AI visibility gaps — prompts where competitors win and we're absent</h2>
+    <div class="panel"><div id="gaps"></div></div>
+  </section>
+
+  <section id="geoaudit">
+    <h2>GEO audit — AI search readiness</h2>
+    <div class="panel"><div id="geo"></div></div>
+  </section>
+
+  <section>
+    <h2>Technical issues</h2>
+    <div class="panel"><div id="issues"></div></div>
+  </section>
+
+  <section>
+    <h2>This month's content plan</h2>
+    <div class="panel"><div id="plan"></div></div>
+  </section>
+
+  <section>
+    <h2>Off-page — backlinks &amp; AI citations</h2>
+    <div class="grid two">
+      <div class="panel"><h3 style="margin:0 0 10px;font-size:13px;color:var(--mut)">Anchor-text profile (live)</h3><div id="anchors"></div></div>
+      <div class="panel"><h3 style="margin:0 0 10px;font-size:13px;color:var(--mut)">LLM-citation pipeline</h3><div id="citations"></div></div>
+    </div>
+  </section>
+
+  <section id="ranks">
+    <h2>Rank tracking (Search Console)</h2>
+    <div class="panel"><div id="ranktable"></div></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const C = getComputedStyle(document.documentElement);
+const col = n => C.getPropertyValue(n).trim();
+const fmtNum = n => n==null ? "—" : (typeof n==="number" ? n.toLocaleString() : n);
+
+function pill(v, good, warn){ // v numeric, thresholds
+  let c = v>=good ? "good" : v>=warn ? "warn" : "bad";
+  return `<span class="pill ${c}">${v}</span>`;
+}
+
+function card(k, v, d){ return `<div class="card"><div class="k">${k}</div><div class="v">${v}</div>${d?`<div class="d">${d}</div>`:""}</div>`; }
+
+function lineChart(id, labels, datasets, opts={}){
+  const el = document.getElementById(id); if(!el) return;
+  new Chart(el, {type:"line", data:{labels, datasets}, options:Object.assign({
+    responsive:true, interaction:{mode:"index",intersect:false},
+    plugins:{legend:{labels:{color:col("--mut"),boxWidth:12,font:{size:11}}},
+      title:{display:!!opts.title,text:opts.title,color:col("--txt"),font:{size:13}}},
+    scales:{x:{ticks:{color:col("--mut"),font:{size:10}},grid:{color:col("--line")}},
+      y:{ticks:{color:col("--mut"),font:{size:10}},grid:{color:col("--line")}}}
+  }, opts.scales?{scales:opts.scales}:{})});
+}
+
+function ds(label, data, color, axis){
+  return {label,data,borderColor:color,backgroundColor:color+"33",
+    tension:.3,borderWidth:2,pointRadius:2,yAxisID:axis||"y"};
+}
+
+// ---- feature toolbar: copy the command, toast, scroll to its panel ----
+(function(){
+  const toast = document.getElementById("toast");
+  let t;
+  function showToast(html){
+    toast.innerHTML = html; toast.classList.add("show");
+    clearTimeout(t); t = setTimeout(()=>toast.classList.remove("show"), 2600);
+  }
+  document.getElementById("toolbar").addEventListener("click", e=>{
+    const b = e.target.closest(".btn"); if(!b) return;
+    const cmd = b.dataset.cmd || "";
+    if(navigator.clipboard && cmd){
+      navigator.clipboard.writeText(cmd).then(
+        ()=>showToast(`Copied <code>${cmd}</code> — paste in the mars-seo-bot repo`),
+        ()=>showToast(`Run <code>${cmd}</code>`));
+    } else { showToast(`Run <code>${cmd}</code>`); }
+    const go = b.dataset.go;
+    if(go){ const el = document.getElementById(go); if(el) el.scrollIntoView({behavior:"smooth", block:"start"}); }
+  });
+})();
+
+fetch("data.json").then(r=>r.json()).then(render).catch(e=>{
+  document.getElementById("subtitle").textContent="No data.json yet — run: python main.py all";
+});
+
+function render(D){
+  document.getElementById("subtitle").textContent = D.brand.domain;
+  document.getElementById("genat").textContent = "generated " + (D.generated_at||"").replace("T"," ");
+
+  // ---- scorecards ----
+  const sc = [];
+  const tech = D.technical||{};
+  const aiv = D.ai_visibility||{};
+  const scan = aiv.scan||aiv;
+  const t = D.targets||{};
+
+  let health = tech.health_score ?? tech.site_health_score;
+  if(health && typeof health==="object") health = health.score; // report stores {score,breakdown}
+  if(health!=null) sc.push(card("Site health", pill(Math.round(health),80,60)+`<span class="d"> /100</span>`,
+     (tech.pages_count||tech.pages?.length||"")+" pages crawled"));
+
+  const present = scan.prompts_present ?? scan.present ?? null;
+  const monitored = scan.prompts_monitored ?? scan.monitored ?? (scan.total_prompts) ?? null;
+  if(monitored!=null) sc.push(card("AI prompt presence",
+     `${fmtNum(present||0)}<span class="d"> / ${fmtNum(monitored)}</span>`,
+     `target ${t.goal_prompt_presence_pct||"—"}% present`));
+
+  const sov = scan.share_of_voice_pct ?? scan.sov_pct;
+  if(sov!=null) sc.push(card("Share of voice", `${sov}%`, "vs competitors in AI answers"));
+
+  // latest KPI snapshot from metrics_history (object keyed YYYY-MM)
+  const mh = D.metrics_history||{};
+  const months = Object.keys(mh).sort();
+  if(months.length){
+    const last = mh[months[months.length-1]];
+    if(last){
+      if(last.organic_users!=null) sc.push(card("Organic users", fmtNum(last.organic_users), months[months.length-1]));
+      if(last.organic_revenue!=null) sc.push(card("Organic revenue", "$"+fmtNum(last.organic_revenue), months[months.length-1]));
+      if(last.domain_rating!=null) sc.push(card("Domain rating", fmtNum(last.domain_rating), "Ahrefs"));
+    }
+  }
+  // backlink + citation scorecards
+  const bl = D.backlinks||{}; const blq = bl.quota||{};
+  if(blq.total_live!=null) sc.push(card("Backlinks (live)", fmtNum(blq.total_live),
+     `${fmtNum(blq.acquired_this_month_at_dr||0)}/${fmtNum(blq.target_links||0)} DR${blq.min_dr||40}+ this month`));
+  const cit = D.citations||{}; const cq = cit.quota||{};
+  if(cq.total_live!=null) sc.push(card("AI citations (live)", fmtNum(cq.total_live),
+     `${fmtNum(cq.acquired_this_month||0)}/${fmtNum(cq.target||0)} this month`));
+
+  const geo = D.geo_audit||{}; const gs = geo.scores||{};
+  if(gs.composite!=null) sc.push(card("GEO score", `${gs.composite}<span class="d"> /100</span>`, gs.band||""));
+  const ranks = D.ranks||{}; const rk = ranks.ranks||ranks;
+  if(rk && rk.page1!=null) sc.push(card("Tracked kw page 1", fmtNum(rk.page1), `${fmtNum(rk.found||0)} of ${fmtNum((rk.tracked||[]).length)} found`));
+
+  document.getElementById("scorecards").innerHTML = sc.join("") ||
+    `<div class="card"><div class="k">No data yet</div><div class="v">—</div><div class="d">run <code>python main.py all</code></div></div>`;
+
+  // ---- site health trend ----
+  const sh = D.site_health_history||[];
+  if(sh.length){
+    lineChart("healthChart", sh.map(r=>r.date),
+      [ds("Health score", sh.map(r=>r.health_score), col("--acc")),
+       ds("Pages 200", sh.map(r=>r.pages_200), col("--good"))],
+      {title:"Site health over time"});
+  } else chartEmpty("healthChart","Site health — no snapshots yet");
+
+  // ---- AI visibility trend ----
+  const ah = D.ai_visibility_history||[];
+  if(ah.length){
+    lineChart("aivChart", ah.map(r=>r.date),
+      [ds("Prompts present", ah.map(r=>r.prompts_present), col("--acc")),
+       ds("SoV %", ah.map(r=>r.sov_pct), col("--acc2"),"y1")],
+      {title:"AI visibility over time",
+       scales:{x:{ticks:{color:col("--mut")},grid:{color:col("--line")}},
+         y:{position:"left",ticks:{color:col("--mut")},grid:{color:col("--line")}},
+         y1:{position:"right",ticks:{color:col("--mut")},grid:{drawOnChartArea:false}}}});
+  } else chartEmpty("aivChart","AI visibility — no scans yet");
+
+  // ---- KPI trend ----
+  if(months.length){
+    lineChart("kpiChart", months,
+      [ds("Organic users", months.map(m=>mh[m].organic_users), col("--acc")),
+       ds("Clicks", months.map(m=>mh[m].clicks), col("--acc2")),
+       ds("Non-branded clicks", months.map(m=>mh[m].nonbranded_clicks), col("--good"),"y1")],
+      {scales:{x:{ticks:{color:col("--mut")},grid:{color:col("--line")}},
+        y:{position:"left",ticks:{color:col("--mut")},grid:{color:col("--line")}},
+        y1:{position:"right",ticks:{color:col("--mut")},grid:{drawOnChartArea:false}}}});
+  } else chartEmpty("kpiChart","KPIs — connect GA4/GSC then run: python main.py report");
+
+  // ---- gap list ----
+  const gaps = (scan.gap_list||scan.gaps||[]);
+  document.getElementById("gaps").innerHTML = gaps.length ? table(
+    ["Prompt","Keyword","Competitors present"],
+    gaps.slice(0,25).map(g=>[g.prompt||g, g.keyword||"", (g.competitors_mentioned||g.competitors||[]).join(", ")])
+  ) : empty("No AI-visibility gaps yet — run a scan with an API key, or via the ai-visibility skill.");
+
+  // ---- issues ----
+  const iss = tech.issues||[];
+  document.getElementById("issues").innerHTML = iss.length ? table(
+    ["Severity","Issue","Fix","# URLs"],
+    iss.slice(0,40).map(i=>[
+      `<span class="sev-${i.severity||'low'}">${(i.severity||'low').toUpperCase()}</span>`,
+      i.issue||i.title||"", i.fix||"", (i.urls?i.urls.length:i.count)??""])
+  ) : empty("No technical issues recorded yet — run: python main.py technical");
+
+  // ---- content plan ----
+  const plan = D.keyword_plan||{};
+  const items = (plan.plan||plan.items||[]).filter(x=>(x.month_index??0)===0);
+  document.getElementById("plan").innerHTML = items.length ? table(
+    ["Keyword","Intent","Vol","Comp","Score","Page type","Primary LLM prompt"],
+    items.map(i=>[i.keyword,i.intent,fmtNum(i.volume),i.competition,i.score,
+      i.page_type,(i.llm_prompts&&i.llm_prompts[0])||""])
+  ) : empty("No plan yet — run: python main.py keywords");
+
+  // ---- anchor-text profile ----
+  const adist = (bl.anchor_distribution||{}); const acounts = adist.counts||{}; const ashares = adist.shares||{};
+  const arec = (bl.anchor_recommendation||{});
+  const atypes = Object.keys(acounts);
+  if(atypes.length && (adist.total_live||0) > 0){
+    let html = table(["Anchor type","#","Share"],
+      atypes.map(k=>[k, fmtNum(acounts[k]), Math.round((ashares[k]||0)*100)+"%"]));
+    if(arec.next_anchor_types) html += `<div class="d" style="margin-top:10px">Next anchors: <code>${arec.next_anchor_types.join(", ")}</code></div>`;
+    (arec.warnings||[]).forEach(w=> html += `<div class="d" style="color:var(--warn);margin-top:6px">⚠️ ${w}</div>`);
+    document.getElementById("anchors").innerHTML = html;
+  } else document.getElementById("anchors").innerHTML = empty("No live links yet — add to the ledger, run: python main.py backlinks");
+
+  // ---- citation pipeline ----
+  const crecs = cit.records||[]; const cwork = cit.worklist||[];
+  if(crecs.length || cwork.length){
+    const byStatus = {};
+    crecs.forEach(r=>{byStatus[r.status]=(byStatus[r.status]||0)+1;});
+    let html = table(["Pipeline","Count"],
+      [["Worklist (researched targets)", cwork.length],
+       ...Object.keys(byStatus).map(s=>[s, byStatus[s]])]);
+    html += `<div class="d" style="margin-top:10px">${fmtNum(cq.acquired_this_month||0)}/${fmtNum(cq.target||0)} citations landed this month</div>`;
+    document.getElementById("citations").innerHTML = html;
+  } else document.getElementById("citations").innerHTML = empty("No citation targets yet — run: python main.py citations");
+
+  // ---- GEO audit panel ----
+  const gcat = gs.categories||{};
+  if(gs.composite!=null || Object.keys(gcat).length){
+    const lbl={ai_visibility:"AI Visibility",schema:"Schema",platform_readiness:"Platform Readiness",content_eeat:"Content / E-E-A-T",technical:"Technical"};
+    let html = `<div style="font-size:15px;margin-bottom:10px">Composite GEO: <b style="color:var(--acc)">${gs.composite??"—"}/100</b> ${gs.band?`(${gs.band})`:""}</div>`;
+    html += table(["Category","Score","Note"],
+      Object.keys(gcat).map(k=>[lbl[k]||k, (gcat[k].score==null?"—":gcat[k].score)+(gcat[k].needs_enrichment?" ⚠️":""), gcat[k].how||""]));
+    const fixes=(geo.fixes||[]).slice(0,6);
+    if(fixes.length){ html+=`<div style="margin-top:12px;color:var(--mut);font-size:12px">Top fixes</div>`+
+      table(["Impact","Issue","Fix"], fixes.map(f=>[f.impact,f.issue,f.fix])); }
+    document.getElementById("geo").innerHTML = html;
+  } else document.getElementById("geo").innerHTML = empty("No GEO audit yet — run: python main.py geo-audit");
+
+  // ---- rank tracking table ----
+  const rtracked=(rk&&rk.tracked)||[];
+  if(rtracked.length){
+    const shown=rtracked.filter(t=>t.position!=null).slice(0,20);
+    document.getElementById("ranktable").innerHTML =
+      `<div style="color:var(--mut);font-size:12px;margin-bottom:8px">${fmtNum(rk.found||0)} tracked keywords found · ${fmtNum(rk.page1||0)} on page 1 · ${fmtNum(rk.top3||0)} in top 3 (${ranks.month||rk.month||""})</div>`+
+      table(["Keyword","Intent","Position","Impressions","Matched query"],
+        shown.map(t=>[t.keyword,t.intent,t.position,fmtNum(t.impressions),t.matched_query||"—"]));
+  } else document.getElementById("ranktable").innerHTML = empty("No rank data — drop a GSC export in gsc/YYYY-MM/ then run: python main.py ranks");
+
+  document.getElementById("foot").innerHTML =
+    `Mars Men SEO/GEO bot · replaces agency deliverables: technical SEO, AI visibility, keyword &amp; content, reporting. `+
+    `Data refreshed by <code>python main.py all</code>. Charts: Chart.js 4.5.0.`;
+}
+
+function table(head, rows){
+  return `<table><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead>`+
+    `<tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c==null?"—":c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+function empty(msg){ return `<div class="empty">${msg}</div>`; }
+function chartEmpty(id,msg){
+  const el=document.getElementById(id); if(el) el.parentElement.innerHTML=`<div class="empty">${msg}</div>`;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "_comment": "Machine-readable schedule for the Mars Men SEO/GEO bot. Feed to the schedule skill / scheduled-tasks MCP, or any cron runner. cwd is the repo root.",
+  "cwd": "mars-seo-bot",
+  "tasks": [
+    {
+      "name": "seo-monthly-run",
+      "cron": "0 7 1 * *",
+      "skill": "seo-monthly-run",
+      "prompt": "Invoke the seo-monthly-run skill and follow it end to end. Post the summary to Slack and include the dashboard link.",
+      "deliver": ["slack"]
+    },
+    {
+      "name": "seo-ai-visibility-weekly",
+      "cron": "0 8 * * 1",
+      "skill": "seo-ai-visibility",
+      "prompt": "Invoke the seo-ai-visibility skill. Report prompts present/monitored, share-of-voice, and the gap list. Post to Slack only if presence or SoV changed.",
+      "deliver": ["slack"]
+    },
+    {
+      "name": "seo-technical-weekly",
+      "cron": "0 8 * * 3",
+      "skill": "seo-technical-audit",
+      "prompt": "Invoke the seo-technical-audit skill. Alert to Slack ONLY if the site-health score dropped more than 5 points vs the last snapshot, or any AI crawler is newly blocked, or an AI-discovery file went missing.",
+      "deliver": ["slack"]
+    },
+    {
+      "name": "seo-monthly-report",
+      "cron": "0 9 3 * *",
+      "skill": "seo-report",
+      "prompt": "Invoke the seo-report skill for the prior full month. Post the narrative summary to Slack and Notion. Include the dashboard link.",
+      "deliver": ["slack", "notion"]
+    },
+    {
+      "name": "seo-qbr",
+      "cron": "0 9 1 1,4,7,10 *",
+      "skill": "seo-report",
+      "prompt": "Invoke the seo-report skill in QBR mode for the prior quarter. Post to Slack and Notion.",
+      "deliver": ["slack", "notion"]
+    }
+  ]
+}

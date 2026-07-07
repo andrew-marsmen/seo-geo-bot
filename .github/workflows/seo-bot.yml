@@ -1,0 +1,75 @@
+name: SEO/GEO bot
+
+# Cloud backup to the local scheduled tasks. Cron is UTC on GitHub Actions.
+# Runs on the default branch (main). Trigger manually any time via "Run workflow".
+on:
+  schedule:
+    - cron: "0 7 1 * *"    # monthly full cycle — 1st of month, 07:00 UTC
+    - cron: "0 8 * * 1"    # weekly light pass — Mondays, 08:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  monthly:
+    # full "do everything the agency did" run, monthly + on manual dispatch
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 1 * *' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run full monthly cycle
+        env:
+          # Optional — set these as repo secrets to unlock live GA4/GSC reporting.
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          OPENPAGERANK_API_KEY: ${{ secrets.OPENPAGERANK_API_KEY }}
+        run: |
+          python main.py all
+          python main.py report || true   # needs creds; never fail the run
+      - name: Upload reports + trend data
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-bot-monthly-${{ github.run_id }}
+          path: |
+            reports/
+            data/
+            dashboard/data.json
+          if-no-files-found: warn
+          retention-days: 90
+
+  weekly:
+    # lighter weekly pass: technical health + AI-visibility + rank tracking
+    if: ${{ github.event.schedule == '0 8 * * 1' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Weekly checks
+        env:
+          OPENPAGERANK_API_KEY: ${{ secrets.OPENPAGERANK_API_KEY }}
+        run: |
+          python main.py technical
+          python main.py ai-visibility
+          python main.py ranks || true
+          python main.py geo-audit cached
+          python main.py dashboard
+      - name: Upload reports + trend data
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-bot-weekly-${{ github.run_id }}
+          path: |
+            reports/
+            data/
+            dashboard/data.json
+          if-no-files-found: warn
+          retention-days: 30

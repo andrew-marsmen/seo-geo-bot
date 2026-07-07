@@ -1,0 +1,14 @@
+# Core (technical audit, ai visibility, keyword/content engine)
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+PyYAML>=6.0
+
+# Reporting — GA4 + Search Console (lazy-imported; only needed for live reporting)
+google-analytics-data>=0.18
+google-api-python-client>=2.100
+google-auth>=2.30
+
+# Optional AI-visibility providers (lazy-imported; only needed if you set the keys)
+anthropic>=0.40
+# openai>=1.40            # uncomment if using OpenAI as a provider

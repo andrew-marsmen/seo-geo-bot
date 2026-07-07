@@ -1,0 +1,150 @@
+# ============================================================================
+# Mars Men — SEO/GEO bot configuration
+# Single source of truth. Every module (technical, ai_visibility, keyword,
+# content, reporting) reads from here. Edit this, not the code.
+# Mirrors the scope previously owned by the SEO agency.
+# ============================================================================
+
+brand:
+  name: "Mars Men"
+  domain: "mengotomars.com"
+  base_url: "https://www.mengotomars.com"
+  category: "Natural testosterone-support supplements (men's hormone health)"
+  # Compliance guardrails the content/keyword engine MUST honor.
+  compliance:
+    # The agency deliberately replaced "booster" with "support" to avoid
+    # restricted supplement-claim terminology. Enforce this.
+    banned_terms: ["booster", "boost testosterone", "cure", "treat", "guaranteed"]
+    preferred_swaps:
+      booster: "support"
+      "testosterone booster": "testosterone support"
+    rules:
+      - "Never make medical claims or promise outcomes."
+      - "Route severe symptoms (e.g. clinically low T) to a clinician."
+      - "Frame as 'support' / 'may help', cite studies, no disease-treatment language."
+
+# Primary money pages + the blog. Rankings/citability tracked against these.
+key_urls:
+  homepage: "/"
+  pdps:
+    - "/products/30-day-supply-starter-kit"
+    - "/products/natural-testosterone-support-try-once"
+  blog_root: "/blogs/mars-men-blog/"
+
+# Competitors used for comparison content + share-of-voice in AI answers.
+competitors:
+  - "TRT (testosterone replacement therapy)"
+  - "Nugenix"
+  - "Test Boost Max"
+  - "Primal Viking"
+  - "Bucked Up RUT"
+  - "Menerals"
+
+# AI-discovery files the bot validates on every technical run.
+# (Agency shipped these in Month 1 "Technical Audit + LLMs.txt".)
+ai_discovery_files:
+  - "/llms.txt"
+  - "/llms-full.txt"
+  - "/agents.md"
+  - "/sitemap_agentic_discovery.xml"
+  - "/robots.txt"
+  - "/sitemap.xml"
+
+# AI crawler user-agents whose robots.txt access we monitor.
+ai_crawlers:
+  - GPTBot            # OpenAI training
+  - OAI-SearchBot     # ChatGPT search
+  - ChatGPT-User      # ChatGPT browsing
+  - ClaudeBot         # Anthropic
+  - Claude-Web
+  - PerplexityBot
+  - Perplexity-User
+  - Google-Extended   # Gemini / AI Overviews training
+  - Googlebot
+  - Bingbot
+  - Amazonbot
+  - Applebot-Extended
+  - cohere-ai
+  - Meta-ExternalAgent
+
+# ----------------------------------------------------------------------------
+# KPIs — mirror the agency's reporting sheet exactly so the QBR/monthly report
+# is a drop-in replacement. source = where the number comes from.
+# ----------------------------------------------------------------------------
+kpis:
+  ga4:
+    - { id: organic_users,        label: "Users: Organic Search" }
+    - { id: organic_sessions,     label: "Organic Sessions" }
+    - { id: organic_new_users,    label: "New Users: Organic" }
+    - { id: organic_revenue,      label: "Organic Revenue", format: usd }
+    - { id: organic_conversions,  label: "Conversions (Organic)" }
+    - { id: llm_views,            label: "LLM Views (Traffic)" }
+    - { id: llm_engaged_sessions, label: "LLM Engaged Sessions" }
+  gsc:
+    - { id: impressions,          label: "Impressions" }
+    - { id: clicks,               label: "Clicks" }
+    - { id: nonbranded_impr,      label: "Non-Branded Impressions" }
+    - { id: nonbranded_clicks,    label: "Non-Branded Clicks" }
+    - { id: blog_impr,            label: "/blog Impressions" }
+    - { id: blog_clicks,          label: "/blog Clicks" }
+  ahrefs:   # free substitute via lib/ahrefs_free.py until a paid key is added
+    - { id: domain_rating,        label: "Domain Rating (DR)" }
+    - { id: referring_domains,    label: "Referring Domains" }
+    - { id: organic_pages,        label: "Organic Pages" }
+    - { id: organic_keywords_us,  label: "Total Organic Keywords (US)" }
+    - { id: kw_page1,             label: "Keywords Ranking Page 1" }
+    - { id: aios,                 label: "AIOs (AI Overviews present)" }
+  ai_visibility:  # our free "Scrunch substitute" (lib/ai_visibility.py)
+    - { id: prompts_present,      label: "# of prompts brand present in" }
+    - { id: prompts_monitored,   label: "total # of prompts monitored" }
+
+targets:
+  links_per_month: 14          # agency quota trended 12 (DR45+) -> 14-16 (DR40+)
+  min_link_dr: 40
+  content_pieces_per_month: 12
+  citations_per_month: 2       # LLM-citation acquisitions/mo (Reddit/SERP/placements)
+  goal_kw_page1: 30            # was 21 in May 2026
+  goal_prompt_presence_pct: 15 # currently 0/531 — first real win target
+
+# Ingredients the brand stack is built on — used by citation comment scaffolds
+# and content. Keep in sync with the actual formula.
+key_ingredients:
+  - "tongkat ali"
+  - "shilajit"
+  - "boron"
+  - "fenugreek"
+  - "zinc"
+  - "vitamin d"
+
+# Named clinical studies the content engine cites to earn AI citations.
+# (These appeared in the agency's "Recommended Actions to rank for LLM Prompt".)
+citable_studies:
+  - { ingredient: "tongkat ali", refs: ["Tambi 2012 (RCT)", "Henkel 2014", "Talbott 2013"] }
+  - { ingredient: "ashwagandha", refs: ["Wankhede 2016", "Lopresti 2019"] }
+  - { ingredient: "fenugreek",   refs: ["Wankhede/ Steels 2011"] }
+  - { ingredient: "shilajit",    refs: ["Pandit 2016", "Das 2016"] }
+  - { ingredient: "boron",       refs: ["Naghii 2011"] }
+  - { ingredient: "vitamin d",   refs: ["Pilz 2011"] }
+  - { ingredient: "zinc",        refs: ["Prasad 1996"] }
+
+# Cadence the scheduler enforces (see scheduled/).
+cadence:
+  technical_audit: "monthly"      # 1st of month
+  site_health_snapshot: "monthly"
+  ai_visibility_scan: "weekly"
+  keyword_refresh: "monthly"
+  content_briefs: "monthly"       # generate the month's 12 briefs
+  performance_report: "monthly"   # 1st: prior-month KPI rollup
+  qbr: "quarterly"
+
+# Files / external systems.
+integrations:
+  ga4_property_id: ""             # set me — numeric GA4 property id
+  gsc_site_url: "https://www.mengotomars.com/"
+  pagespeed_api_key: ""          # optional; free PSI tier works without
+  notion_content_db: ""          # optional Notion database id for content sync
+  notion_token: ""               # optional Notion integration token (else push via connector)
+  slack_channel: ""              # optional report delivery
+  ahrefs_api_key: ""             # optional; else lib/ahrefs_free.py substitute used
+  openpagerank_api_key: ""       # optional free key (openpagerank.com) — DR proxy
+  gsc_export_dir: ""             # optional; dir of GSC CSV exports (default: repo gsc/)

@@ -1,0 +1,525 @@
+# Mars Men brand terms — split branded vs non-branded GSC queries.
+# Merged from the agency's ~794-variant list (mars/mengo/marz variants only).
+# One term per line, matched case-insensitively with word boundaries.
+# '#' lines ignored. Edit freely.
+@mars.com email
+a man who went to mars
+alpha mars
+alpha mars review
+amars
+benefits of mars
+built by mars supplement
+call mars
+can i buy mars
+can you buy mars
+contact mars
+cápsulas mars
+d mars
+does mars drug test
+does mars for men really work
+does mars for men work
+does mars work for men
+does marsman work
+ghc by mars
+ghc mars
+gotomars
+has man been on mars
+has man been to mars
+have men been to mars
+how much money does mars cost
+how to buy mars4
+is mars for men legit
+is marsman legit
+is men go to mars legit
+is there a subscription service available for mars products?
+login mars
+m m mars
+ma mars
+maes men
+magicmars
+male mars
+man from mars
+man from the mars
+man go to mars.com
+man mars
+man on mars
+mango mars
+mango to mars
+mangotomars
+manle mars
+manmars
+manomars
+mar men
+mar men's
+mar mens
+marrs men
+mars "t booster" or "testosterone booster" blood pressure
+mars .en
+mars account
+mars affiliate program
+mars and men
+mars bio
+mars blood flow pills
+mars booster
+mars by ghc
+mars by ghc australia
+mars by ghc australia review
+mars by ghc canada
+mars by ghc coupon code
+mars by ghc discount code
+mars by ghc men supplement
+mars by ghc official website
+mars by ghc review
+mars by ghc review before and after
+mars by ghc reviews
+mars by ghc shilajit
+mars by ghc side effects
+mars by ghc testosterone booster ingredients
+mars by ghc uk
+mars by ghc website
+mars by gnc
+mars canada supplements
+mars capsule
+mars capsules
+mars capsules for men
+mars company phone number
+mars contact
+mars contact number
+mars control
+mars coupon code first order
+mars creatine
+mars customer care
+mars customer service
+mars customer service number
+mars customer service phone number
+mars daily booster
+mars daily booster review
+mars dashboard
+mars dietary supplements
+mars discount code first order
+mars ed
+mars ed treatment
+mars edge
+mars email
+mars email address
+mars enhancement pills
+mars enhancement supplements
+mars erectile dysfunction
+mars exchange
+mars fir men
+mars fit
+mars for him
+mars for him reviews
+mars for me
+mars for men
+mars for men amazon
+mars for men ingredients
+mars for men latest
+mars for men review
+mars for men reviews
+mars for men reviews trustpilot
+mars for men side effects
+mars for men supplement
+mars for men supplement review
+mars for men tablets
+mars for men testosterone
+mars for.men
+mars from the wellness company
+mars german
+mars ghc
+mars ghc discount code
+mars ghc review
+mars ghc reviews
+mars ghc shilajit
+mars ghc testosterone booster
+mars ghc uk
+mars ghc usa
+mars giveaway
+mars global for me
+mars global for men
+mars global shilajit
+mars global supplements
+mars global testosterone
+mars gmc
+mars gnc
+mars go
+mars go to men
+mars growth max
+mars growth max combo
+mars health
+mars health boosters
+mars health for men
+mars health inc
+mars health supplements
+mars herbal
+mars herbs
+mars homme
+mars hormone supplement
+mars iii
+mars inc email address
+mars inc phone number
+mars incorporated phone number
+mars ingredients
+mars international men
+mars international supplements
+mars lion mane
+mars lion's mane
+mars lion's mane benefits
+mars lions mane
+mars log in
+mars login
+mars m
+mars ma
+mars made
+mars male
+mars male enhancement
+mars male enhancement pills
+mars man
+mars man latest
+mars man review
+mars man reviews
+mars man side effects
+mars man supplement
+mars man supplement ingredients
+mars man supplement review
+mars man supplements
+mars man testosterone
+mars man testosterone booster
+mars man testosterone reviews
+mars marden
+mars me
+mars me.
+mars meb
+mars med supply coupon codes
+mars med supply coupons
+mars med supply discount codes
+mars med supply rebates
+mars mem
+mars men
+mars men review
+mars men reviews
+mars men starter kit
+mars men supplement
+mars men supplements
+mars men t support
+mars men testosterone
+mars men testosterone support
+mars men" natural testosterone support ingredients
+mars men" supplement
+mars men" supplement ingredients
+mars men" supplement review
+mars men" testosterone booster
+mars men" testosterone booster ingredients
+mars men" testosterone supplement
+mars men" testosterone supplement ingredients
+mars men" testosterone support supplement
+mars military sweepstakes
+mars min
+mars mn
+mars mo
+mars mrn
+mars muscle builder
+mars mwn
+mars n
+mars natural
+mars natural ashwagandha
+mars natural boosters
+mars natural supplements
+mars natural supplements reviews
+mars natural testosterone booster
+mars nen
+mars nitric oxide
+mars nitric oxide capsules
+mars nitric oxide capsules reviews
+mars nitric oxide supplement
+mars nitro flux
+mars nmn
+mars nmn supplement
+mars number
+mars nutrition
+mars nutrition reviews
+mars of men
+mars offer
+mars official website
+mars online
+mars order
+mars penis growth
+mars peptide
+mars peptides
+mars petcare contact
+mars phone
+mars phone number
+mars pill
+mars pills
+mars pills for men
+mars pills for men reviews
+mars pills reviews
+mars plus
+mars portal
+mars portal login
+mars power
+mars power for men
+mars power for men review
+mars power supplement reviews
+mars power supplements
+mars power supps
+mars power sups
+mars pre workout
+mars prostate supplement
+mars returns
+mars reviews
+mars reviews for men
+mars rewards
+mars sa
+mars service desk
+mars service desk phone number
+mars sex pills
+mars shilajit
+mars shilajit review
+mars shilajit reviews and complaints
+mars shilajit testosterone
+mars shop
+mars sign in
+mars soap
+mars soldier
+mars sport
+mars subscription
+mars suplemento
+mars suplements
+mars supliments
+mars supp
+mars supplement
+mars supplement for men
+mars supplement reviews
+mars supplements
+mars supplements for men
+mars supplements for performance
+mars supplements reviews
+mars supplements testosterone
+mars supplements uk
+mars suppliment
+mars suppliments
+mars supply
+mars t
+mars tablets
+mars tablets benefits
+mars tablets dietary supplement
+mars tablets for men
+mars test booster
+mars testo
+mars testo fuel product information
+mars testo fuel supplement reviews
+mars testosterona
+mars testosterone
+mars testosterone booster
+mars testosterone booster review
+mars testosterone review
+mars testosterone supplement
+mars testosterone support
+mars testosterone support reviews
+mars to men
+mars to men review
+mars to men supplement
+mars trt
+mars v
+mars venus supplements
+mars vitality
+mars vitality max
+mars vitamin
+mars vitamins
+mars vitamins for men
+mars vitasteron
+mars vitasteron review
+mars vitasteron reviews
+mars vitasterone
+mars website
+mars wellness
+mars wellness company
+mars wellness official website
+mars wellness store
+mars win
+mars's
+mars-men
+mars.com
+mars.me
+mars.men
+mars.men review
+mars.men reviews
+mars2
+mars4 coupon code
+mars4 promo code
+mars4 referral code
+mars4 scam
+marsamongmen
+marsapp
+marsbrand
+marscom
+marsd
+marse
+marsformen
+marsformen reviews
+marsghc
+marsghc.com reviews
+marshealth
+marsman
+marsman company
+marsman ingredients
+marsman review
+marsman reviews
+marsman supplement
+marsman supplement review
+marsman supplements
+marsman testosterone
+marsman testosterone booster
+marsman testosterone supplement
+marsman.com
+marsmans
+marsme
+marsmeb
+marsmem
+marsmen
+marsmin
+marsmwn
+marsn
+marsnen
+marspower
+marspowersupps
+marspowersupps grow penis
+marsprays
+marss logo
+marsshop
+marssupplements.com about us
+marstomen
+marsvenus supplements
+marswellness
+marz man
+marz martian
+marz men
+marz supplement
+marzman
+marzmen
+me go to mars
+me mars
+mears men
+megamars
+megotomars
+mem go to mars
+men are for mars
+men are from mars store
+men are from mars supplement
+men are from mars testosterone
+men are mars
+men for mars
+men from marrs
+men from mars
+men from mars supplement
+men from mars testosterone
+men go mars
+men go to mars
+men go to mars .com
+men go to mars cancel subscription
+men go to mars discount code
+men go to mars ingredients
+men go to mars price $59 monthly
+men go to mars review
+men go to mars reviews
+men go to mars supplement
+men go to mars supplement ingredients
+men go to mars supplement reddit
+men go to mars supplement review
+men go to mars supplement reviews
+men go to mars testosterone
+men go to mars testosterone booster reviews
+men go to mars testosterone review
+men go to mars testosterone reviews
+men go to mars.com
+men go to.mars
+men go.to.mars
+men goes to mars
+men goes to mars.com
+men goto mars
+men mars
+men mars reviews
+men mars supplement
+men mars supplement reviews
+men mars testosterone
+men mars testosterone reviews
+men of mars
+men of mars supplement
+men on mars
+men on mars supplement
+men on mars testosterone
+men to mars
+men to mars review
+men to mars supplement
+men to mars supplement review
+men to mars testosterone
+men's mars
+men's mars review
+men's mars reviews
+men's mars supplement
+menarefrommars
+menfrommars
+mengo
+mengo 2 mars
+mengo app
+mengo to mars
+mengo to mars reviews
+mengo to mars.com
+mengoestomars
+mengomars
+mengotmars
+mengoto
+mengotomar
+mengotomara
+mengotomars
+mengotomars.com
+mengotomats
+menmars
+menofmars
+menonmars
+mens go to mars
+mens naar mars
+mens to mars
+mensgotomars
+mensmars
+mentogomars
+mentomars
+mmars
+mmars reviews
+msrs men
+my mars
+my mars login
+mymars login
+natural testosterone support" "mars men" ingredients
+pastillas mars
+phone number for mars
+pills for men with mars
+portal mars logowanie
+price mars
+shilajit mars
+shop at mars
+shop mars
+shopatmars
+sp mars
+sp mars ghc usa
+sp mars-ghc-usa
+sp marsman
+suplemento mars
+t mars
+t-mars
+tapmars
+the mars man
+the master mind of mars
+the wellness company mars
+the wellness company mars testosterone support
+tomars
+twc mars
+what is mars by ghc
+what is mars for men
+what is mars man
+what is marsman
+what products do mars make
+what products does mars make
+willmars
+www mars

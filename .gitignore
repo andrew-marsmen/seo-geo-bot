@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets — never commit credentials
+*.key.json
+service-account*.json
+.env
+.env.*
+
+# Generated outputs (keep reports/.gitkeep, briefs are regenerated)
+reports/*.json
+reports/*.md
+reports/briefs/
+reports/drafts/
+reports/geo-fixes/
+reports/onpage-fixes/
+data/*.json
+dashboard/data.json
+
+# OS
+.DS_Store

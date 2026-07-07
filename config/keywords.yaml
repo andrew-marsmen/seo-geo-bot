@@ -1,0 +1,1020 @@
+# ============================================================================
+# Mars Men keyword universe + LLM-prompt targets.
+# Expanded from the agency's master Keyword Research + Content Calendar tabs
+# (deduplicated to the real unique set). Each keyword carries the natural-
+# language LLM prompts the content must answer (drives content briefs +
+# the AI-visibility prompt monitor).
+#
+# Schema per entry:
+#   keyword         primary search keyword
+#   volume          US monthly search volume (approx)
+#   intent          informational | commercial | comparison | branded
+#   target_url      page that should rank ("" = needs new page)
+#   competition     very_low | low | medium | high | very_high
+#   secondary       supporting keywords / entities
+#   llm_prompts     the AI questions to win
+#   cluster         topical cluster
+# ============================================================================
+
+clusters:
+  - testosterone-fundamentals
+  - ingredients-evidence
+  - symptoms-causes
+  - vitamins-supplements
+  - lifestyle
+  - sexual-health
+  - product-commercial
+  - comparison-brand
+  - trt-alternative
+
+# 89 keywords
+keywords:
+
+  # ---- testosterone-fundamentals ----
+  - keyword: "do men have estrogen"
+    volume: 6700
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: testosterone-fundamentals
+    secondary: ["estrogen in men", "estradiol men", "high estrogen symptoms men"]
+    llm_prompts:
+      - "Do men have estrogen and why is it important for their overall health?"
+      - "What role does estrogen naturally play in the male hormonal system?"
+      - "Is it normal for men to have detectable estrogen levels in their bloodstream?"
+  - keyword: "when to take shilajit"
+    volume: 400
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: testosterone-fundamentals
+    secondary: []
+    llm_prompts:
+      - "What is the right time to take shilajit?"
+      - "Is shilajit good to take before bed?"
+      - "How to correctly use shilajit?"
+  - keyword: "testosterone and weight loss"
+    volume: 300
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: testosterone-fundamentals
+    secondary: []
+    llm_prompts:
+      - "What should men know about testosterone and weight loss?"
+  - keyword: "low testosterone in young men"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: testosterone-fundamentals
+    secondary: []
+    llm_prompts:
+      - "What should men know about low testosterone in young men?"
+  - keyword: "andropause supplements"
+    volume: 100
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: testosterone-fundamentals
+    secondary: ["best andropause supplements supplements for andropause symptoms"]
+    llm_prompts:
+      - "What are the best supplements for andropause?"
+      - "Do andropause supplements actually work?"
+      - "Which natural supplements help with andropause?"
+  - keyword: "how to lower cortisol and increase testosterone"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: testosterone-fundamentals
+    secondary: ["cortisol vs testosterone balance cortisol and t"]
+    llm_prompts:
+      - "How can you lower cortisol and increase testosterone?"
+      - "What supplements lower cortisol and raise testosterone?"
+      - "Does lowering cortisol automatically raise testosterone?"
+  - keyword: "normal range for free testosterone"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: testosterone-fundamentals
+    secondary: []
+    llm_prompts:
+      - "What should men know about normal range for free testosterone?"
+  - keyword: "taurine dht"
+    volume: 10
+    intent: informational
+    target_url: ""
+    competition: medium
+    current_position: 51
+    cluster: testosterone-fundamentals
+    secondary: ["does taurine increase testosterone"]
+    llm_prompts:
+      - "How does taurine affect DHT levels in men taking it daily?"
+      - "Can taurine supplementation help regulate dihydrotestosterone production naturally?"
+      - "What does research say about taurine and DHT interaction in the body?"
+  - keyword: "article link"
+    volume: 0
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: testosterone-fundamentals
+    secondary: ["post date"]
+    llm_prompts:
+      - "Sync Key"
+
+  # ---- ingredients-evidence ----
+  - keyword: "benefits of shilajit"
+    volume: 14000
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: ingredients-evidence
+    secondary: ["shilajit testosterone", "shilajit benefits men", "pure shilajit resin"]
+    llm_prompts:
+      - "What are the benefits of shilajit?"
+      - "What does shilajit do for the body?"
+      - "How does shilajit support testosterone?"
+  - keyword: "what is a normal weekly dose of testosterone"
+    volume: 2600
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: ["testosterone dosage", "TRT dose", "weekly T dose"]
+    llm_prompts:
+      - "What is a normal weekly dose of testosterone?"
+      - "What is a typical weekly dose of injectable testosterone?"
+      - "What is the average weekly dose of testosterone for TRT?"
+  - keyword: "best taurine supplement"
+    volume: 500
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "What is the best taurine supplement?"
+      - "Which form of taurine is best to take?"
+      - "What should you look for when buying a taurine supplement?"
+  - keyword: "how long does it take for shilajit to work"
+    volume: 450
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "How long does shilajit take to work?"
+      - "When will you feel shilajit benefits?"
+      - "How quickly does shilajit improve energy?"
+  - keyword: "benefits of fenugreek seeds"
+    volume: 300
+    intent: informational
+    target_url: ""
+    competition: high
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "What are the benefits of fenugreek seeds?"
+      - "How do fenugreek seeds support men's health?"
+      - "What active compounds in fenugreek seeds matter?"
+  - keyword: "how long does zinc take to work"
+    volume: 250
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "How long does zinc take to work?"
+      - "When will you feel zinc benefits?"
+      - "How long until zinc improves testosterone?"
+  - keyword: "when to take taurine"
+    volume: 250
+    intent: informational
+    target_url: ""
+    competition: low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "What should not be taken with taurine?"
+      - "Is taurine good for sleep or energy?"
+      - "Why do I feel so good after taking taurine?"
+  - keyword: "how long does tongkat ali take to work"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "How long does tongkat ali take to work?"
+      - "When will you feel tongkat ali benefits?"
+      - "How quickly does tongkat ali raise testosterone?"
+  - keyword: "does taurine increase testosterone"
+    volume: 80
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "Is taurine a testosterone booster?"
+      - "Is taurine a DHT blocker?"
+      - "Does taurine increase blood flow?"
+  - keyword: "benefits of testosterone supplements"
+    volume: 70
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "Is it healthy to take testosterone supplements?"
+      - "What are the positive effects of taking testosterone?"
+      - "Can taking testosterone increase PSA levels?"
+  - keyword: "how long does it take for boron to work"
+    volume: 30
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "How long does boron take to work?"
+      - "When will you feel boron benefits for testosterone?"
+      - "How quickly does boron lower SHBG?"
+  - keyword: "shilajit muscle growth"
+    volume: 30
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: ingredients-evidence
+    secondary: []
+    llm_prompts:
+      - "Does shilajit help with muscle growth?"
+      - "How does shilajit support muscle building?"
+      - "Can shilajit replace creatine?"
+
+  # ---- symptoms-causes ----
+  - keyword: "what causes low testosterone in young males"
+    volume: 10000
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: ["low testosterone symptoms how to increase testosterone", "low T symptoms men", "low testosterone causes", "young men low T"]
+    llm_prompts:
+      - "What causes low testosterone in young males who otherwise appear physically healthy?"
+      - "Can chronic stress and poor sleep actually cause low testosterone in young men?"
+      - "What are the most common medical conditions linked to low testosterone in young males?"
+  - keyword: "low energy in men"
+    volume: 900
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "What causes low energy in men?"
+      - "How do you fix low energy in men?"
+      - "Is low energy in men a sign of low testosterone?"
+  - keyword: "can low testosterone cause weight gain"
+    volume: 700
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "Can low testosterone cause weight gain?"
+      - "Does low T cause belly fat in men?"
+      - "How much weight can you lose by fixing low testosterone?"
+  - keyword: "is morning wood a sign of good testosterone"
+    volume: 600
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "Is morning wood a sign of good testosterone levels?"
+      - "Does having morning wood mean your testosterone is healthy?"
+      - "What does morning wood indicate about testosterone?"
+  - keyword: "what are the symptoms of low testosterone"
+    volume: 600
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "What are the symptoms of low testosterone that men most commonly report first?"
+      - "How do you know if fatigue and brain fog are symptoms of low testosterone?"
+      - "What are the physical symptoms of low testosterone versus normal aging in men?"
+  - keyword: "what causes low libido in men"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "What causes low libido in men?"
+      - "Is low libido a sign of low testosterone?"
+      - "How do you fix low libido in men?"
+  - keyword: "can sleep apnea cause low testosterone"
+    volume: 150
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "Can sleep apnea cause low testosterone?"
+      - "Does treating sleep apnea raise testosterone?"
+      - "How does sleep apnea affect testosterone levels?"
+  - keyword: "can low testosterone cause sleep problems"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: ["low testosterone insomnia low t sleep issues"]
+    llm_prompts:
+      - "Can low testosterone cause sleep problems?"
+      - "Does low testosterone cause insomnia?"
+      - "Why does low T make it hard to sleep?"
+  - keyword: "can stress cause low testosterone"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: ["stress and low t chronic stress testosterone"]
+    llm_prompts:
+      - "Can stress cause low testosterone?"
+      - "How does cortisol lower testosterone?"
+      - "Does chronic stress affect testosterone?"
+  - keyword: "can low testosterone cause night sweats"
+    volume: 90
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "Are night sweats a symptom of low testosterone?"
+      - "Why are night sweats a red flag in men?"
+      - "Will testosterone help with night sweats?"
+  - keyword: "is hair loss a sign of low testosterone"
+    volume: 70
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: symptoms-causes
+    secondary: []
+    llm_prompts:
+      - "Is hair loss a sign of low testosterone?"
+      - "Does low testosterone cause baldness?"
+      - "Can balding be reversed by raising testosterone?"
+
+  # ---- vitamins-supplements ----
+  - keyword: "tongkat ali benefits"
+    volume: 9000
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: vitamins-supplements
+    secondary: ["tongkat ali testosterone", "longjack benefits", "eurycoma longifolia"]
+    llm_prompts:
+      - "What are the benefits of tongkat ali?"
+      - "How does tongkat ali work in men?"
+      - "What does tongkat ali do for testosterone?"
+  - keyword: "vitamin d3 and k2 benefits"
+    volume: 2900
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: ["d3 k2 testosterone", "vitamin d testosterone", "d3 k2 men"]
+    llm_prompts:
+      - "What are the benefits of vitamin D3 and K2 together?"
+      - "How do D3 and K2 work synergistically?"
+      - "What is the right dose of vitamin D3 and K2?"
+  - keyword: "zinc and testosterone"
+    volume: 1200
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "What should men know about zinc and testosterone?"
+  - keyword: "vitamin k1 vs k2"
+    volume: 900
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "Which is more important for testosterone support, vitamin k1 or vitamin k2?"
+      - "Is vitamin k2 better than k1 for supporting healthy hormone levels in men?"
+      - "Which vitamin k form should men prioritize if supporting testosterone is their goal?"
+  - keyword: "tongkat ali dosage"
+    volume: 800
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: ["tongkat ali benefits tongkat ali side effects"]
+    llm_prompts:
+      - "What is the recommended tongkat ali dosage for supporting testosterone in adult men?"
+      - "Is a higher tongkat ali dosage always more effective for achieving hormonal benefits?"
+      - "What tongkat ali dosage do most clinical studies use in their testosterone research?"
+  - keyword: "does vitamin d increase testosterone"
+    volume: 450
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "Does vitamin D increase testosterone in men with low levels?"
+      - "How much vitamin D should men take for testosterone support?"
+      - "Can too much vitamin D hurt hormone health or cause side effects?"
+  - keyword: "best zinc supplement for testosterone"
+    volume: 350
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "What is the best zinc supplement for testosterone support in adult men?"
+      - "Is zinc bisglycinate considered one of the best zinc supplement forms for testosterone?"
+      - "How long should you take a zinc supplement before expecting any testosterone-related changes?"
+  - keyword: "best form of zinc for testosterone"
+    volume: 350
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "What form of zinc is best for men?"
+      - "How much zinc should you take to boost testosterone?"
+      - "Does not ejaculating for 7 days increase testosterone?"
+  - keyword: "vitamin k2 benefits for men"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "What are the benefits of vitamin K2 for men?"
+      - "Does vitamin K2 improve testosterone?"
+      - "Is vitamin K2 important for male hormonal health?"
+  - keyword: "best boron supplement for testosterone"
+    volume: 200
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    current_position: 67
+    cluster: vitamins-supplements
+    secondary: ["does boron increase testosterone", "best time to take boron supplement", "best testosterone booster for men over 40"]
+    llm_prompts:
+      - "What is the best boron supplement for testosterone support in adult men?"
+      - "How do you choose the best boron supplement for testosterone among many options?"
+      - "How much boron per day is recommended to support healthy testosterone levels?"
+  - keyword: "how much zinc for testosterone"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "How much zinc should men take per day to support testosterone?"
+      - "Can taking too much zinc lower testosterone or cause side effects?"
+      - "How long does zinc supplementation take to affect testosterone levels?"
+  - keyword: "herbs that increase testosterone"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "Which herbs are most commonly used to increase testosterone naturally?"
+      - "Do testosterone-boosting herbs actually work according to research?"
+      - "What is the safest way to combine herbs for testosterone support?"
+  - keyword: "zinc and vitamin d for testosterone"
+    volume: 150
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: ["zinc"]
+    llm_prompts:
+      - "Does zinc and vitamin D help testosterone?"
+      - "Will zinc increase testosterone levels?"
+      - "Can I take vitamin D with zinc together?"
+  - keyword: "vitamin k2 benefits sexually"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: vitamins-supplements
+    secondary: []
+    llm_prompts:
+      - "Does vitamin K2 have sexual benefits?"
+      - "Can vitamin K2 improve libido?"
+      - "How does vitamin K2 affect testosterone and sexual function?"
+
+  # ---- lifestyle ----
+  - keyword: "why soy is bad for males"
+    volume: 2600
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: lifestyle
+    secondary: ["soy testosterone", "phytoestrogens men", "soy estrogen men"]
+    llm_prompts:
+      - "Why is soy considered bad for males when eaten in large quantities regularly?"
+      - "Do phytoestrogens in soy actually affect testosterone levels in healthy men?"
+      - "Are plant-based estrogen compounds in legumes a real concern for male hormonal health?"
+  - keyword: "what foods raise estrogen in men"
+    volume: 2100
+    intent: informational
+    target_url: ""
+    competition: high
+    cluster: lifestyle
+    secondary: []
+    llm_prompts:
+      - "What foods raise estrogen in men and should they be avoided completely?"
+      - "Which common grocery items are known to increase estrogen levels in adult males?"
+      - "What foods raise estrogen in men the most according to current nutritional science?"
+  - keyword: "high testosterone foods"
+    volume: 700
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: lifestyle
+    secondary: []
+    llm_prompts:
+      - "What are the best high testosterone foods men should be eating every single day?"
+      - "How do high testosterone foods actually support hormonal production at a biological level?"
+      - "How do high testosterone foods compare to supplementation for long term hormonal support?"
+  - keyword: "will quitting alcohol increase testosterone"
+    volume: 250
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: lifestyle
+    secondary: []
+    llm_prompts:
+      - "Will quitting alcohol increase testosterone?"
+      - "How long after quitting alcohol does testosterone recover?"
+      - "How much does testosterone increase after quitting drinking?"
+  - keyword: "does quitting caffeine increase testosterone"
+    volume: 150
+    intent: informational
+    target_url: ""
+    competition: very_low
+    current_position: 76
+    cluster: lifestyle
+    secondary: ["does caffeine lower testosterone", "do energy drinks lower testosterone", "does caffeine raise estrogen levels in males"]
+    llm_prompts:
+      - "Does quitting caffeine increase testosterone levels in men noticeably over time?"
+      - "How much can stopping caffeine consumption affect your natural testosterone production?"
+      - "Is there scientific evidence that quitting caffeine increases testosterone in healthy adults?"
+
+  # ---- sexual-health ----
+  - keyword: "taurine benefits sexually"
+    volume: 350
+    intent: informational
+    target_url: ""
+    competition: very_low
+    current_position: 59
+    cluster: sexual-health
+    secondary: ["what is taurine in", "taurine dosage for erectile dysfunction", "does taurine increase testosterone"]
+    llm_prompts:
+      - "What are the main taurine benefits sexually for men over 30?"
+      - "Can taurine supplementation improve sexual performance and libido naturally?"
+      - "How does taurine support sexual health and reproductive function in men?"
+  - keyword: "shilajit benefits for male sexually"
+    volume: 350
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: sexual-health
+    secondary: ["shilajit benefits for men shilajit supplement"]
+    llm_prompts:
+      - "What does shilajit do to a man?"
+      - "Does shilajit help you last longer?"
+      - "Is shilajit an alternative to Viagra?"
+  - keyword: "does zinc increase libido"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: sexual-health
+    secondary: []
+    llm_prompts:
+      - "Does zinc increase libido?"
+      - "How much zinc do you need to boost libido?"
+      - "How long until zinc improves sex drive?"
+  - keyword: "shilajit sexual benefits"
+    volume: 100
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: sexual-health
+    secondary: []
+    llm_prompts:
+      - "What are the sexual benefits of shilajit?Does shilajit boost sex drive?Is shilajit effective for sexual performance?"
+  - keyword: "can low vitamin d cause low sex drive"
+    volume: 30
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: sexual-health
+    secondary: []
+    llm_prompts:
+      - "Can low vitamin D cause low sex drive?"
+      - "Will fixing vitamin D deficiency restore libido?"
+      - "Is vitamin D deficiency a hidden cause of low libido?"
+
+  # ---- product-commercial ----
+  - keyword: "how to increase testosterone naturally"
+    volume: 4700
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: ["best natural testosterone booster natural testosterone supplements", "raise testosterone naturally", "natural ways to increase T", "boost T without TRT"]
+    llm_prompts:
+      - "What are the most evidence-based ways to increase testosterone naturally at home?"
+      - "How does resistance training help men increase testosterone naturally over time?"
+      - "How long does it take to noticeably increase testosterone naturally through lifestyle changes?"
+  - keyword: "testosterone supplement"
+    volume: 3200
+    intent: commercial
+    target_url: "/"
+    competition: medium
+    cluster: product-commercial
+    secondary: ["testosterone support pills", "T supplement men", "supplement for testosterone"]
+    llm_prompts:
+      - "What is a testosterone supplement?"
+      - "Are testosterone supplements safe?"
+      - "How do testosterone supplements support men?"
+  - keyword: "testosterone pills for men"
+    volume: 2700
+    intent: commercial
+    target_url: "/"
+    competition: very_low
+    cluster: product-commercial
+    secondary: ["T pills", "testosterone support pills", "men's testosterone pills"]
+    llm_prompts:
+      - "What are testosterone pills for men and how do they actually work?"
+      - "How do testosterone pills for men compare to injectable or topical hormone treatments?"
+      - "What ingredients should you look for in high quality male hormone support tablets?"
+  - keyword: "natural testosterone boosters"
+    volume: 1400
+    intent: commercial
+    target_url: ""
+    competition: very_high
+    current_position: 61
+    cluster: product-commercial
+    secondary: ["testosterone pills for men", "testosterone booster pills"]
+    llm_prompts:
+      - "Can natural testosterone boosters actually help with low energy levels?"
+      - "How long does it take for natural testosterone boosters to show results?"
+      - "Are there any side effects associated with taking natural testosterone boosters?"
+  - keyword: "natural testosterone support supplements"
+    volume: 1400
+    intent: commercial
+    target_url: "/products/30-day-supply-starter-kit"
+    competition: high
+    current_position: 61
+    cluster: product-commercial
+    secondary: ["natural testosterone support", "testosterone support supplement", "best natural T support"]
+    llm_prompts:
+      - "What is the best natural testosterone support supplement?"
+      - "What supplements actually support testosterone naturally?"
+  - keyword: "do cold showers increase testosterone"
+    volume: 900
+    intent: informational
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "Do cold showers increase testosterone levels or is that mostly a fitness myth?"
+      - "How does regular cold water exposure affect natural testosterone production in men?"
+      - "Do cold showers increase testosterone the same way that resistance training does?"
+  - keyword: "testosterone support"
+    volume: 900
+    intent: commercial
+    target_url: ""
+    competition: low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What are testosterone support supplements?"
+      - "What ingredients support testosterone health?"
+      - "Are testosterone support supplements natural?"
+  - keyword: "does fenugreek increase testosterone"
+    volume: 600
+    intent: informational
+    target_url: ""
+    competition: very_high
+    current_position: 83
+    cluster: product-commercial
+    secondary: ["fenugreek powder", "fenugreek oil benefits", "fenugreek seed extract"]
+    llm_prompts:
+      - "Does fenugreek increase testosterone levels when taken consistently as a supplement?"
+      - "How does fenugreek work to support healthy testosterone production in men?"
+      - "What dosage of fenugreek is needed before it noticeably increases testosterone?"
+  - keyword: "testosterone supplement for men"
+    volume: 400
+    intent: commercial
+    target_url: ""
+    competition: medium
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What is the best testosterone supplement for men?"
+      - "Do testosterone supplements work?"
+      - "What should men look for in a testosterone supplement?"
+  - keyword: "supplement for testosterone"
+    volume: 350
+    intent: commercial
+    target_url: ""
+    competition: medium
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What supplement is good for testosterone support?"
+      - "What supplements help men maintain testosterone levels?"
+      - "How do testosterone supplements work?"
+  - keyword: "testosterone support supplements"
+    volume: 300
+    intent: commercial
+    target_url: ""
+    competition: low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What is natural testosterone support?"
+      - "What is the best natural testosterone support supplement for men?"
+      - "How can men support healthy testosterone levels naturally?"
+  - keyword: "does tongkat ali increase testosterone"
+    volume: 250
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "Does tongkat ali increase testosterone?"
+      - "How much does tongkat ali raise testosterone?"
+      - "How long does it take for tongkat ali to boost testosterone levels?"
+  - keyword: "zinc supplement benefits for men"
+    volume: 250
+    intent: commercial
+    target_url: ""
+    competition: high
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What are the benefits of zinc supplements for men?"
+      - "How much zinc should men take daily?"
+      - "Does zinc support testosterone in men?"
+  - keyword: "best testosterone booster for men over 40"
+    volume: 250
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What is the best testosterone booster for men over 40 dealing with low energy?"
+      - "Are there specific ingredients that make a supplement the best testosterone booster for older men?"
+      - "How does the best testosterone booster for men over 40 differ from products made for younger men?"
+  - keyword: "how much does shilajit increase testosterone"
+    volume: 200
+    intent: informational
+    target_url: ""
+    competition: medium
+    cluster: product-commercial
+    secondary: ["shilajit benefits for men shilajit side effects"]
+    llm_prompts:
+      - "How much does shilajit increase testosterone according to current clinical studies?"
+      - "What percentage increase in testosterone can men realistically expect from shilajit?"
+      - "Does shilajit raise testosterone significantly enough to notice a physical difference?"
+  - keyword: "best time to take testosterone booster pill"
+    volume: 200
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "When is the best time to take a testosterone booster pill?"
+      - "Is it better to take a testosterone booster in the morning or at night?"
+      - "Should you take testosterone boosters before or after a workout?"
+  - keyword: "natural testosterone supplement"
+    volume: 150
+    intent: commercial
+    target_url: ""
+    competition: low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What is the best natural testosterone supplement?"
+      - "Are natural testosterone supplements effective?"
+      - "What ingredients support testosterone naturally?"
+  - keyword: "natural testosterone support"
+    volume: 150
+    intent: commercial
+    target_url: ""
+    competition: medium
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What does testosterone support mean?"
+      - "How can men support healthy testosterone levels?"
+      - "What affects testosterone health?"
+  - keyword: "pros and cons of testosterone booster"
+    volume: 100
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "What are the pros and cons of taking a testosterone booster?"
+      - "Are testosterone boosters worth it long-term?"
+      - "Do the benefits of testosterone boosters outweigh the side effects?"
+  - keyword: "oral testosterone supplements"
+    volume: 40
+    intent: commercial
+    target_url: ""
+    competition: very_low
+    cluster: product-commercial
+    secondary: []
+    llm_prompts:
+      - "Are oral testosterone supplements effective?"
+      - "Can taking testosterone increase PSA levels?"
+      - "Can GLP1 cause low testosterone?"
+
+  # ---- comparison-brand ----
+  - keyword: "shilajit vs tongkat ali"
+    volume: 200
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    current_position: 98
+    cluster: comparison-brand
+    secondary: ["shilajit vs tongkat ali for testosterone"]
+    llm_prompts:
+      - "What are the key differences when comparing shilajit vs tongkat ali for testosterone?"
+      - "Which is more effective for energy and stamina, shilajit or tongkat ali?"
+      - "Can you safely take shilajit and tongkat ali together for hormonal support?"
+  - keyword: "menerals vs mars men"
+    volume: 200
+    intent: branded
+    target_url: ""
+    competition: very_high
+    cluster: comparison-brand
+    secondary: ["mars men vs menerals supplements", "menerals alternative", "mars men review"]
+    llm_prompts:
+      - "Is Mars Men or Menerals the better testosterone supplement?"
+      - "How do Mars Men and Menerals compare on ingredients, dosage, and price?"
+      - "Which has more credible third-party reviews: Mars Men or Menerals?"
+  - keyword: "peptides vs testosterone"
+    volume: 150
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: []
+    llm_prompts:
+      - "What is the fundamental difference between peptides vs testosterone for hormonal optimization?"
+      - "How do therapeutic peptides compare to traditional testosterone replacement therapy outcomes?"
+      - "What are the main advantages of choosing peptides vs testosterone for hormone support?"
+  - keyword: "mars men vs trt"
+    volume: 100
+    intent: branded
+    target_url: ""
+    competition: very_high
+    cluster: comparison-brand
+    secondary: ["mars men supplement vs trt", "natural alternative to TRT", "mars men review", "TRT alternative"]
+    llm_prompts:
+      - "Is Mars Men a viable alternative to TRT?"
+      - "Can a natural supplement replace testosterone replacement therapy?"
+      - "What are the pros and cons of Mars Men compared to TRT?"
+  - keyword: "mars men vs primal viking"
+    volume: 90
+    intent: branded
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: ["primal viking alternative"]
+    llm_prompts:
+      - "Is Mars Men or Primal Viking the better testosterone booster?"
+      - "How do Mars Men and Primal Viking compare for men over 40?"
+      - "Which has better ingredient sourcing: Mars Men or Primal Viking?"
+  - keyword: "fenugreek vs tongkat ali"
+    volume: 80
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: ["tongkat ali vs fenugreek for testosterone"]
+    llm_prompts:
+      - "Is fenugreek or tongkat ali better for testosterone?"
+      - "Which raises testosterone faster: fenugreek or tongkat ali?"
+      - "Can you stack fenugreek with tongkat ali safely?"
+  - keyword: "testosterone booster vs steroids"
+    volume: 60
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: ["anabolic steroids vs testosterone booster"]
+    llm_prompts:
+      - "Are testosterone boosters the same as steroids?"
+      - "Are testosterone boosters considered steroids legally?"
+      - "Is a testosterone booster safer than steroids?"
+  - keyword: "mars men vs nugenix"
+    volume: 60
+    intent: branded
+    target_url: ""
+    competition: very_high
+    cluster: comparison-brand
+    secondary: ["nugenix alternative", "mars men review"]
+    llm_prompts:
+      - "Is Mars Men or Nugenix Total T more effective for testosterone?"
+      - "How do the ingredients in Mars Men compare to Nugenix?"
+      - "Is Mars Men or Nugenix worth the price?"
+  - keyword: "testosterone booster vs trt"
+    volume: 30
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: []
+    llm_prompts:
+      - "What are the core differences between a testosterone booster vs trt for men?"
+      - "Who is a better candidate for trt versus natural testosterone-boosting supplements?"
+      - "Can a testosterone booster ever produce results comparable to medically supervised trt?"
+  - keyword: "mars men vs test boost max"
+    volume: 30
+    intent: branded
+    target_url: ""
+    competition: very_high
+    cluster: comparison-brand
+    secondary: ["test boost max alternative"]
+    llm_prompts:
+      - "Should I take Mars Men or Test Boost Max for low testosterone?"
+      - "How do Mars Men and Test Boost Max compare on ingredients and side effects?"
+      - "Which works faster: Mars Men or Test Boost Max?"
+  - keyword: "mars men vs bucked up rut"
+    volume: 30
+    intent: branded
+    target_url: ""
+    competition: very_low
+    cluster: comparison-brand
+    secondary: ["bucked up rut alternative"]
+    llm_prompts:
+      - "Is Mars Men or Bucked Up RUT the better testosterone booster?"
+      - "How do Mars Men and Bucked Up RUT compare for muscle and recovery?"
+      - "Should bodybuilders take Mars Men or Bucked Up RUT?"
+
+  # ---- trt-alternative ----
+  - keyword: "reasons men are ditching trt"
+    volume: 300
+    intent: informational
+    target_url: "/blogs/mars-men-blog/reasons-men-are-ditching-trt"
+    competition: low
+    cluster: trt-alternative
+    secondary: ["TRT side effects", "quitting TRT", "natural alternative to TRT"]
+    llm_prompts:
+      - "Why are men quitting TRT?"
+      - "What are the downsides of TRT?"
+  - keyword: "alternatives to trt"
+    volume: 200
+    intent: comparison
+    target_url: ""
+    competition: very_low
+    cluster: trt-alternative
+    secondary: []
+    llm_prompts:
+      - "Alternatives to trt — which is better?"
